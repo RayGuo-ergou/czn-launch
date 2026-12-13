@@ -1,0 +1,16 @@
+# Built binaries
+/czn
+*.exe
+
+# Never commit login or session data
+credential.json
+state.json
+czn_session.json
+czn-qr.png
+*.tmp
+
+# Editor / OS junk
+.idea/
+.vscode/
+*.swp
+.DS_Store
